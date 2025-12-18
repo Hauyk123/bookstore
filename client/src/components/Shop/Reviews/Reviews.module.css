@@ -1,0 +1,15 @@
+/* client/src/components/Shop/Reviews/Reviews.module.css */
+.reviewItem {
+    background-color: #f9f9f9;
+}
+.avatarCircle { /* Class mới cho avatar */
+    width: 30px; /* Thay đổi kích thước này */
+    height: 30px; /* Và kích thước này */
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 5px;
+    flex-shrink: 0;
+}
+.userInfo {
+    margin-left: 10px;
+}
